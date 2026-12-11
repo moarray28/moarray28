@@ -1,6 +1,10 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ritesh More&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building things on the internet&descAlignY=55" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Ritesh More+👋;Former Software Engineer Intern at Revvity;Building things on the internet" alt="Typing SVG"/>
+
+<img src="./images/banner.svg" alt="Ritesh More, AI and Software Engineer" width="100%"/>
+
+![Open to](https://img.shields.io/badge/Open%20to-AI%20%26%20Software%20Engineer%20roles-2ea44f?style=for-the-badge)
+![Location](https://img.shields.io/badge/Based%20in%20Mumbai-Open%20across%20India-58A6FF?style=for-the-badge)
+
 </div>
 
 ## ⌨️ About Me
