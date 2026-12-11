@@ -26,7 +26,11 @@
     <text x="450" y="176" opacity="0">Built agent tooling at Revvity
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.2;0.25;1" dur="12s" begin="3s" repeatCount="indefinite"/>
     </text>
-    <text x="450" y="176" opacity="0">Benchmarking retrieval and grounded replies
+    <text x="450" y="176" opacity="0">Benchmarking retrieval and grounded replies in AI
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.2;0.25;1" dur="12s" begin="6s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="450" y="176" opacity="0">Builds dynamic websites
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.2;0.25;1" dur="12s" begin="6s" repeatCount="indefinite"/>
     </text>
     <text x="450" y="176" opacity="0">Open to roles anywhere in India
