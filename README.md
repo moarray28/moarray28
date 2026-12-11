@@ -2,6 +2,8 @@
 
 <img src="./images/banner.svg" alt="Ritesh More, AI and Software Engineer" width="100%"/>
 
+
+
 ![Open to](https://img.shields.io/badge/Open%20to-AI%20%26%20Software%20Engineer%20roles-0d1117?style=for-the-badge&labelColor=161b22&color=58A6FF)
 ![Location](https://img.shields.io/badge/Based%20in%20Mumbai-Open%20across%20India-0d1117?style=for-the-badge&labelColor=161b22&color=7C3AED)
 
